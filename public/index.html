@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -5,51 +6,63 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Everyday makes simple T-shirts for everyday wear. Explore the white T-shirt and find a style that feels like you."
+      content="Everyday makes simple T-shirts for everyday wear. Find an easy starting point for your everyday style."
     />
     <title>Everyday — made simple</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="lifestyle.css" />
     <script src="shop.js" defer></script>
   </head>
+
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+
     <aside class="brand-note" aria-label="Everyday brand note">
-      <span
-        ><strong>Everyday, made simple.</strong> One white T-shirt, room for
-        your point of view.</span
-      >
-      <a href="styleguide.html"
-        >Our approach <span aria-hidden="true">↗</span></a
-      >
+      <span>
+        <strong>Everyday, made simple.</strong>
+        One simple tee. Plenty of ways to make it yours.
+      </span>
+      <a href="styleguide.html">
+        Our approach <span aria-hidden="true">↗</span>
+      </a>
     </aside>
+
     <header class="site-header wrap">
-      <a class="brand-link" href="index.html" aria-label="Everyday home"
-        ><img
+      <a class="brand-link" href="index.html" aria-label="Everyday home">
+        <img
           class="wordmark"
           src="assets/everyday-daily-fold.svg"
           alt="Everyday, with the Daily Fold mark"
           width="175"
           height="32"
-      /></a>
+        />
+      </a>
+
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-link" href="index.html" aria-current="page">Shop</a>
         <a class="nav-link" href="styleguide.html">Style guide</a>
-        <a class="nav-link" href="studio.html"
-          >Studio <span aria-hidden="true">↗</span></a
-        >
+        <a class="nav-link" href="studio.html">
+          Studio <span aria-hidden="true">↗</span>
+        </a>
       </nav>
-      <a class="bag-link" href="#demo-bag" aria-label="View demo bag"
-        >Demo bag <span id="bag-count" class="bag-count">0</span></a
-      >
+
+      <a class="bag-link" href="#demo-bag" aria-label="View demo bag">
+        Demo bag <span id="bag-count" class="bag-count">0</span>
+      </a>
     </header>
 
     <main id="main">
+
+      <!-- Main product section -->
       <section class="product-section wrap" aria-labelledby="product-title">
+
         <div class="product-visual">
           <div class="visual-label">
-            <span>Everyday / 001</span><span>The white T-shirt</span>
+            <span>Everyday / 001</span>
+            <span>The white T-shirt</span>
           </div>
+
           <img
             class="shirt-image"
             src="assets/white-shirt.svg"
@@ -58,104 +71,251 @@
             height="880"
             fetchpriority="high"
           />
+
           <div class="image-caption">
-            <span>One product. Room for your point of view.</span
-            ><span aria-hidden="true">↙</span>
+            <span>A simple starting point for every day.</span>
+            <span aria-hidden="true">↙</span>
           </div>
         </div>
+
         <div class="product-information">
+
           <p class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span> The Everyday
-            edit / demo
+            <span class="status-dot" aria-hidden="true"></span>
+            A little simplicity / Everyday
           </p>
-          <h1 id="product-title">The white<br />T-shirt.</h1>
-          <p class="product-intro">Everyday, made simple.</p>
+
+          <h1 id="product-title">
+            Everyday,<br />made simple.
+          </h1>
+
+          <p class="product-intro">
+            One simple tee. Plenty of ways to make it yours.
+          </p>
+
           <p class="muted product-description">
-            Comfortable, simple T-shirts for everyday wear.
+            An uncomplicated starting point for whatever your day looks like.
+            Keep things simple or add your own personal touch.
           </p>
+
           <div class="price-row">
             <p class="price">$28 <span>USD</span></p>
             <span class="micro-label">Fictional demo price</span>
           </div>
+
           <form id="product-form" class="product-form" novalidate>
             <fieldset aria-describedby="size-help size-error">
-              <legend>Choose a size</legend>
+
+              <legend>Find your size</legend>
+
               <p id="size-help" class="field-help">
-                Demo sizes: S, M, L, and XL.
+                Choose a size to try out the demo.
               </p>
+
               <div class="size-options">
-                <label class="size-option"
-                  ><input type="radio" name="size" value="S" /><span
-                    >S</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="M" /><span
-                    >M</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="L" /><span
-                    >L</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="XL" /><span
-                    >XL</span
-                  ></label
-                >
+
+                <label class="size-option">
+                  <input type="radio" name="size" value="S" />
+                  <span>S</span>
+                </label>
+
+                <label class="size-option">
+                  <input type="radio" name="size" value="M" />
+                  <span>M</span>
+                </label>
+
+                <label class="size-option">
+                  <input type="radio" name="size" value="L" />
+                  <span>L</span>
+                </label>
+
+                <label class="size-option">
+                  <input type="radio" name="size" value="XL" />
+                  <span>XL</span>
+                </label>
+
               </div>
-              <p id="size-error" class="field-error" role="alert" hidden>
+
+              <p
+                id="size-error"
+                class="field-error"
+                role="alert"
+                hidden
+              >
                 Choose a size before adding the shirt to your demo bag.
               </p>
+
             </fieldset>
-            <button class="button button-primary add-button" type="submit">
+
+            <button
+              class="button button-primary add-button"
+              type="submit"
+            >
               Add to demo bag <span aria-hidden="true">↗</span>
             </button>
           </form>
+
           <p class="demo-disclaimer">
-            A classroom interaction, using fictional product data. No order,
-            payment, or personal information is collected.
+            A classroom interaction using fictional product data.
+            No order, payment, or personal information is collected.
           </p>
+
           <dl class="product-facts">
+
             <div>
               <dt>Color</dt>
               <dd>White</dd>
             </div>
+
             <div>
               <dt>Brand</dt>
               <dd>Everyday</dd>
             </div>
+
             <div>
-              <dt>Details</dt>
-              <dd>Sample product information</dd>
+              <dt>Style</dt>
+              <dd>Simple and casual</dd>
             </div>
+
           </dl>
         </div>
       </section>
 
+      <!-- New lifestyle photography section -->
+      <section
+        class="lifestyle-section"
+        aria-labelledby="lifestyle-title"
+      >
+
+        <div class="lifestyle-heading wrap">
+
+          <p class="eyebrow">
+            Everyday / Real life
+          </p>
+
+          <h2 id="lifestyle-title">
+            Made for the little<br />moments in between.
+          </h2>
+
+          <p class="lifestyle-intro">
+            Meeting friends, grabbing coffee, or heading out for the day.
+            Sometimes the simplest things are the easiest to make your own.
+          </p>
+
+        </div>
+
+        <div class="lifestyle-grid wrap">
+
+          <article class="lifestyle-card lifestyle-card-large">
+
+            <img
+              src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85"
+              alt="Casual street-style fashion in an everyday city setting"
+              loading="lazy"
+            />
+
+            <div class="lifestyle-card-caption">
+              <span>01 / Out and about</span>
+              <h3>Made for your everyday plans.</h3>
+              <p>
+                Keep it simple when you're heading out.
+              </p>
+            </div>
+
+          </article>
+
+          <article class="lifestyle-card">
+
+            <img
+              src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1000&q=85"
+              alt="Relaxed casual clothing and everyday street style"
+              loading="lazy"
+            />
+
+            <div class="lifestyle-card-caption">
+              <span>02 / Your own style</span>
+              <h3>Wear it your way.</h3>
+              <p>
+                A simple base for your own ideas.
+              </p>
+            </div>
+
+          </article>
+
+          <article class="lifestyle-card">
+
+            <img
+              src="https://images.unsplash.com/photo-1523398002811-999ca8DEC234?auto=format&fit=crop&w=1000&q=85"
+              alt="Everyday casual clothing in a relaxed lifestyle setting"
+              loading="lazy"
+            />
+
+            <div class="lifestyle-card-caption">
+              <span>03 / Keep it easy</span>
+              <h3>Nothing complicated.</h3>
+              <p>
+                Start with the basics and make them yours.
+              </p>
+            </div>
+
+          </article>
+
+        </div>
+
+        <div class="lifestyle-footer wrap">
+          <p>
+            No big statement needed. Just a simple place to start.
+          </p>
+        </div>
+
+      </section>
+
+      <!-- Existing styling interactions -->
       <section
         class="brand-principles wrap"
         aria-label="Everyday styling ideas"
       >
-        <article class="styling-note" aria-labelledby="styling-note-title">
+
+        <article
+          class="styling-note"
+          aria-labelledby="styling-note-title"
+        >
+
           <p class="eyebrow">A little, for free</p>
-          <h2 id="styling-note-title">A simple styling idea.</h2>
+
+          <h2 id="styling-note-title">
+            A simple styling idea.
+          </h2>
+
           <p class="styling-tip-copy">
             Start with the plain white tee and pieces you already enjoy wearing.
+            There is no right or wrong way to make it your own.
           </p>
+
         </article>
-        <section class="style-choice" aria-labelledby="style-choice-title">
+
+        <section
+          class="style-choice"
+          aria-labelledby="style-choice-title"
+        >
+
           <p class="eyebrow">Your call / optional</p>
-          <h2 id="style-choice-title">How do you want to wear it?</h2>
+
+          <h2 id="style-choice-title">
+            How do you want to wear it?
+          </h2>
+
           <p class="field-help">
-            Pick a direction to see a matching idea. Your choice is not saved.
+            Pick a direction to see a matching idea.
+            Your choice is not saved.
           </p>
+
           <div
             class="style-choice-options"
             role="group"
             aria-label="Style direction"
           >
+
             <button
               class="button button-secondary style-choice-button"
               type="button"
@@ -164,6 +324,7 @@
             >
               Keep it understated
             </button>
+
             <button
               class="button button-secondary style-choice-button"
               type="button"
@@ -172,7 +333,9 @@
             >
               Add a little expression
             </button>
+
           </div>
+
           <p
             id="style-suggestion"
             class="style-choice-suggestion"
@@ -181,19 +344,24 @@
             aria-atomic="true"
             hidden
           ></p>
+
         </section>
       </section>
 
+      <!-- Existing demo bag functionality -->
       <section
         id="demo-bag"
         class="bag-section wrap"
         aria-labelledby="bag-title"
       >
+
         <div>
           <p class="eyebrow">A small working interaction</p>
           <h2 id="bag-title">Your demo bag.</h2>
         </div>
+
         <div class="bag-details">
+
           <p
             id="bag-status"
             class="bag-message"
@@ -203,23 +371,43 @@
           >
             Your demo bag is empty. Choose a size to try it.
           </p>
+
           <ul id="bag-items" class="bag-items"></ul>
-          <button id="clear-bag" class="text-button" type="button" disabled>
+
+          <button
+            id="clear-bag"
+            class="text-button"
+            type="button"
+            disabled
+          >
             Empty demo bag
           </button>
+
           <p class="field-help">
-            The bag resets when this page reloads. There is no checkout.
+            The bag resets when this page reloads.
+            There is no checkout.
           </p>
+
         </div>
       </section>
+
     </main>
 
     <footer class="site-footer wrap">
-      <p>Everyday <span class="footer-separator"> / </span> Daily Fold</p>
-      <p class="footer-tagline">A simple starting point for every day.</p>
-      <a href="styleguide.html"
-        >The Everyday approach <span aria-hidden="true">↗</span></a
-      >
+
+      <p>
+        Everyday <span class="footer-separator"> / </span> Daily Fold
+      </p>
+
+      <p class="footer-tagline">
+        A simple starting point for every day.
+      </p>
+
+      <a href="styleguide.html">
+        The Everyday approach <span aria-hidden="true">↗</span>
+      </a>
+
     </footer>
+
   </body>
 </html>
