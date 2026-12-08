@@ -194,3 +194,32 @@
     font-size: 0.78rem;
   }
 }
+
+/* Prevent mobile grid and flex items from forcing horizontal overflow */
+@media (max-width: 760px) {
+  .site-header > *,
+  .main-nav > *,
+  .product-section > *,
+  .brand-principles > *,
+  .bag-section > *,
+  .lifestyle-grid > *,
+  .site-footer > * {
+    min-width: 0;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+  }
+
+  .image-caption,
+  .price-row {
+    flex-wrap: wrap;
+  }
+
+  .product-information h1,
+  .lifestyle-heading h2,
+  .lifestyle-card-caption h3 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
