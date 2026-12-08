@@ -1,13 +1,17 @@
 /* Everyday lifestyle photography section */
 
 .lifestyle-section {
+  max-width: 100%;
+  min-width: 0;
   padding-block: 5rem;
   background: var(--color-accent);
 }
 
 .lifestyle-heading {
+  width: min(100% - 2.5rem, 780px);
+  min-width: 0;
+  margin-inline: auto;
   text-align: center;
-  max-width: 780px;
 }
 
 .lifestyle-heading .eyebrow {
@@ -15,9 +19,11 @@
 }
 
 .lifestyle-heading h2 {
+  max-width: 100%;
   margin-top: 1rem;
-  font-size: clamp(2.5rem, 5vw, 4.8rem);
+  font-size: clamp(2rem, 5vw, 4.8rem);
   line-height: 1.05;
+  overflow-wrap: break-word;
 }
 
 .lifestyle-intro {
@@ -25,20 +31,23 @@
   margin: 1.3rem auto 0;
   color: var(--color-muted);
   font-size: 0.95rem;
+  overflow-wrap: break-word;
 }
 
 /* Photography layout */
 
 .lifestyle-grid {
   display: grid;
-  grid-template-columns: 1.25fr 1fr;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
   grid-template-rows: auto auto;
   gap: 1.5rem;
+  min-width: 0;
   margin-top: 3rem;
 }
 
 .lifestyle-card {
   min-width: 0;
+  max-width: 100%;
   background: var(--color-paper);
 }
 
@@ -49,6 +58,7 @@
 .lifestyle-card img {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: 290px;
   object-fit: cover;
 }
@@ -59,7 +69,9 @@
 }
 
 .lifestyle-card-caption {
+  min-width: 0;
   padding: 1.3rem 1.4rem 1.5rem;
+  overflow-wrap: break-word;
 }
 
 .lifestyle-card-caption span {
@@ -74,15 +86,18 @@
   margin-top: 0.65rem;
   font-size: 1.35rem;
   letter-spacing: -0.035em;
+  overflow-wrap: break-word;
 }
 
 .lifestyle-card-caption p {
   margin-top: 0.5rem;
   color: var(--color-muted);
   font-size: 0.82rem;
+  overflow-wrap: break-word;
 }
 
 .lifestyle-footer {
+  min-width: 0;
   margin-top: 2.5rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--color-line);
@@ -90,15 +105,24 @@
   font-size: 0.85rem;
 }
 
-/* Tablet layout */
+/* Keep the homepage headings inside smaller screens */
 
 @media (width <= 760px) {
+  .product-information h1 {
+    font-size: clamp(3.2rem, 8.8vw, 4.2rem);
+    overflow-wrap: break-word;
+  }
+
   .lifestyle-section {
     padding-block: 3.5rem;
   }
 
+  .lifestyle-heading {
+    width: calc(100% - 2.5rem);
+  }
+
   .lifestyle-heading h2 {
-    font-size: clamp(2.5rem, 8vw, 3.8rem);
+    font-size: clamp(1.8rem, 6vw, 2.8rem);
   }
 
   .lifestyle-intro {
@@ -106,7 +130,7 @@
   }
 
   .lifestyle-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 1rem;
     margin-top: 2rem;
   }
@@ -142,7 +166,7 @@
   }
 
   .lifestyle-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.2rem;
   }
 
@@ -159,7 +183,7 @@
   }
 
   .lifestyle-heading h2 {
-    font-size: 2.6rem;
+    font-size: clamp(1.8rem, 7.5vw, 2.35rem);
   }
 
   .lifestyle-card-caption h3 {
@@ -168,5 +192,34 @@
 
   .lifestyle-footer {
     font-size: 0.78rem;
+  }
+}
+
+/* Prevent mobile grid and flex items from forcing horizontal overflow */
+@media (max-width: 760px) {
+  .site-header > *,
+  .main-nav > *,
+  .product-section > *,
+  .brand-principles > *,
+  .bag-section > *,
+  .lifestyle-grid > *,
+  .site-footer > * {
+    min-width: 0;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+  }
+
+  .image-caption,
+  .price-row {
+    flex-wrap: wrap;
+  }
+
+  .product-information h1,
+  .lifestyle-heading h2,
+  .lifestyle-card-caption h3 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 }
