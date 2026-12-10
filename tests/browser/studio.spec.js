@@ -76,10 +76,10 @@ test("style guide uses the Everyday logo and live color tokens", async ({
     "assets/everyday-daily-fold.svg",
   );
   await expect(page.locator('[data-color-token="--color-paper"]')).toHaveText(
-    "#f7f7f3",
+    "#f4f0e8",
   );
   await expect(page.locator('[data-color-token="--color-ink"]')).toHaveText(
-    "#171a18",
+    "#272722",
   );
   await expect(page.locator(".persuasion-grid > div")).toHaveCount(2);
 });

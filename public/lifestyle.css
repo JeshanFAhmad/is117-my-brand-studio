@@ -196,7 +196,7 @@
 }
 
 /* Prevent mobile grid and flex items from forcing horizontal overflow */
-@media (max-width: 760px) {
+@media (width <= 760px) {
   .site-header > *,
   .main-nav > *,
   .product-section > *,
